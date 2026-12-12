@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "lastUpdate": "2026-12-10",
+  "protocols": {
+    "apple": {
+      "enabled": true,
+      "payloads": [
+        {"name": "Device Popup", "hex": "071907201F55"},
+        {"name": "Action Modal", "hex": "070F20205546"},
+        {"name": "Nearby Info",  "hex": "0710201F5546"}
+      ]
+    },
+    "microsoft": {
+      "enabled": true,
+      "prefix": "030080",
+      "devices": [
+        "MX Master 3", "MX Keys", "WH-1000XM5", "SoundLink Flex",
+        "Xbox Controller", "Surface Pen", "Surface Precision Mouse"
+      ]
+    },
+    "samsung": {
+      "enabled": true,
+      "buds": {
+        "prefix": "42098102141503210109",
+        "suffix": "063C948E00000000C700",
+        "modelIds": [
+          "EE7A0C", "9D1700", "39EA48", "A7C62C", "850116", "3D8F41",
+          "AE063C", "B8B905", "EAAA17", "D30704", "9DB006", "101F1A",
+          "859608", "8E4503", "2C6740", "3F6718", "42C519", "AE073A", "011716"
+        ]
+      },
+      "watch": {
+        "prefix": "010002000101FF000043",
+        "modelIds": [
+          "1A", "01", "02", "03", "04", "05", "06", "07", "08", "09",
+          "0A", "0B", "0C", "11", "12", "13", "14", "15", "16", "17",
+          "18", "1B", "1C", "1D", "1E", "20"
+        ]
+      }
+    },
+    "google_fast_pair": {
+      "enabled": true,
+      "modelIds": ["0000A1", "0000B1", "0000C1"]
+    }
+  },
+  "settings": {
+    "rotationIntervalMs": 1000,
+    "txPower": "high",
+    "legacyMode": false
+  }
+}
