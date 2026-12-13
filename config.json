@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "1.7",
+    "version":  "1.8",
     "lastUpdate":  "2026-12-10",
     "protocols":  {
                       "apple":  {
@@ -104,5 +104,35 @@
                      "rotationIntervalMs":  1000,
                      "txPower":  "high",
                      "legacyMode":  false
-                 }
+                 },
+    "profiles":  [
+                     {
+                         "id":  "lovespouse_vibe_low",
+                         "brand":  "LoveSpouse",
+                         "mode":  "BLE_ADV",
+                         "manufacturerId":  65520,
+                         "payloadHex":  "6D010300000000000000000000"
+                     },
+                     {
+                         "id":  "lovespouse_vibe_pulse",
+                         "brand":  "LoveSpouse",
+                         "mode":  "BLE_ADV",
+                         "manufacturerId":  65520,
+                         "payloadHex":  "6D020A00000000000000000000"
+                     },
+                     {
+                         "id":  "apple_proximity_burst",
+                         "brand":  "Apple",
+                         "mode":  "BLE_ADV",
+                         "manufacturerId":  76,
+                         "payloadHex":  "071907022075AA3001000045121212000000000000000000000000"
+                     },
+                     {
+                         "id":  "apple_ios17_legacy_test",
+                         "brand":  "Apple",
+                         "mode":  "BLE_ADV",
+                         "manufacturerId":  76,
+                         "payloadHex":  "12020000000000000000000000000000000000"
+                     }
+                 ]
 }
